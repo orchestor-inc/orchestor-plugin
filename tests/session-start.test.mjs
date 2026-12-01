@@ -19,6 +19,7 @@ test('session hook returns packaged context even from an unrelated project', t =
   const root = fileURLToPath(new URL('../', import.meta.url));
   const context = readFileSync(new URL('../orchestor-session.md', import.meta.url), 'utf8');
   assert.equal(parsed.hookSpecificOutput.additionalContext, `Orchestor plugin root: ${root}\n${context}`);
+  assert.match(parsed.hookSpecificOutput.additionalContext, /\b7 core skills and 35 job skills\b/);
   assert.ok(!output.includes('SECRET_SENTINEL'));
   assert.ok(!output.includes('PRIVATE_SENTINEL'));
   assert.ok(!output.includes(cwd));

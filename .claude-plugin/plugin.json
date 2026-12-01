@@ -1,12 +1,14 @@
 {
   "name": "orchestor",
-  "version": "0.6.0",
-  "description": "30 Orchestor skills and hosted MCP for image, video and audio generation, video editing, product photography, ads, UGC videos, thumbnails, dubbing and explainers.",
+  "version": "0.7.0",
+  "description": "42 Orchestor skills and hosted MCP for image, video and audio generation, video editing, product photography, ads, UGC videos, thumbnails, dubbing and explainers.",
   "author": {
     "name": "Orchestor",
     "url": "https://orchestor.io"
   },
   "repository": "https://github.com/orchestor-inc/orchestor-plugin",
+  "icon": "./assets/orchestor.png",
+  "privacyPolicyUrl": "https://www.orchestor.io/privacy",
   "license": "MIT",
   "keywords": [
     "orchestor",

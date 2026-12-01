@@ -62,16 +62,35 @@ returns the output. Each generation spends credits from the authorized workspace
 | --- | --- |
 | **MCP** | `.mcp.json` connects to `https://mcp.orchestor.io/mcp` over OAuth. The plugin contains no credentials. |
 | **[Core skills](orchestor.md#core-skills)** | 7 skills for setup, image and video generation, product photography, video editing, text to speech, motion transfer and timeline assembly. |
-| **[Job skills](orchestor.md#job-skills)** | 23 skills for deliverables such as ads, UGC videos, thumbnails, dubbed videos and narrated explainers. |
+| **[Job skills](orchestor.md#job-skills)** | 35 skills for deliverables such as ads, UGC videos, thumbnails, dubbed videos and narrated explainers. |
 | **Session hook** | Adds a short pointer to the plugin's skills at session start. It reads only packaged files: no project scan, network call or credential access. |
 
 The skills also work with the `orc` CLI. Install it with
 `curl -fsSL https://orchestor.io/install | sh`; CLI and MCP sign-ins are separate.
 
+### New job skills in 0.7.0
+
+| Skill | Task |
+| --- | --- |
+| [Ad resize pack](skills/orchestor-ad-resize-pack/SKILL.md) | Resize an approved ad for multiple placements |
+| [Ad localization](skills/orchestor-ad-localization/SKILL.md) | Adapt ad copy, narration and captions for each market |
+| [Game UA ad](skills/orchestor-game-ua-ad/SKILL.md) | Make a game install ad using actual gameplay |
+| [Virtual try-on](skills/orchestor-virtual-try-on/SKILL.md) | Show a model wearing a photographed garment or accessory |
+| [Social carousel](skills/orchestor-social-carousel/SKILL.md) | Create a set of slides and copy for a social post |
+| [Article cover image](skills/orchestor-article-cover-image/SKILL.md) | Make an article cover, a social preview and a square image |
+| [Music video](skills/orchestor-music-video/SKILL.md) | Cut a music video to the beats and sections of a song |
+| [Picture story](skills/orchestor-picture-story/SKILL.md) | Illustrate a story with consistent characters across pages |
+| [Podcast clip recut](skills/orchestor-podcast-clip-recut/SKILL.md) | Turn podcast or interview highlights into captioned vertical clips |
+| [Character identity kit](skills/orchestor-character-identity-kit/SKILL.md) | Create reusable character sheets, reference images and an identity checklist |
+| [Product launch video](skills/orchestor-product-launch-video/SKILL.md) | Make a launch film and shorter vertical cuts |
+| [Campaign mockup set](skills/orchestor-campaign-mockup-set/SKILL.md) | Show an approved campaign visual across placements such as billboards and phone screens |
+
 ## Telemetry
 
 This plugin does not send telemetry. Calls to Orchestor through the CLI or MCP
 are product requests and follow the service's normal authentication.
+
+[Privacy](https://www.orchestor.io/privacy)
 
 ## Skills source
 

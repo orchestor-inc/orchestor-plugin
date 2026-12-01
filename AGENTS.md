@@ -9,4 +9,3 @@ Update that pin and run `pnpm sync:skills`; do not edit imported bodies here.
 Run `pnpm validate` and `pnpm test` after changing distribution files.
 
 Do not add credentials, workspace exports, or customer answers to this repository.
-The repository remains private until the owner explicitly authorizes publication.

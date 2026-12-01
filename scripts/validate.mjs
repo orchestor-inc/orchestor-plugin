@@ -23,6 +23,7 @@ assert.equal(market.plugins[0].source, './');
 const source = json('skills-source.json');
 assert.match(source.commit, /^[a-f0-9]{40}$/);
 assert.equal(source.repository, 'https://github.com/orchestor-inc/skills.git');
+assert.equal(Object.keys(source.skills).length, 42, 'Expected 42 pinned skills');
 assert.deepEqual(readdirSync(resolve(root, 'skills')).sort(), Object.keys(source.skills).sort());
 for (const [name, files] of Object.entries(source.skills)) {
   assert.match(name, /^orchestor(?:-[a-z0-9]+)*$/);
@@ -49,4 +50,4 @@ for (const path of ['.mcp.json', 'mcp.json']) {
   assert.deepEqual(json(path), {mcpServers:{orchestor:{type:'http',url:'https://mcp.orchestor.io/mcp'}}});
 }
 assert.equal(json('.kimi-plugin/plugin.json').mcpServers.orchestor.url, 'https://mcp.orchestor.io/mcp');
-console.log(`Validated ${Object.keys(source.skills).length} pinned skills, 4 manifests, commands, agents, and MCP settings`);
+console.log(`Validated ${Object.keys(source.skills).length} pinned skills, 4 plugin manifests, the marketplace entry, commands, agents, and MCP settings`);

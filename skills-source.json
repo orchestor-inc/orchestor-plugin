@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/orchestor-inc/skills.git",
-  "commit": "19b7bb96ec44104b4bdd7aca073c0c532b3b2b21",
+  "commit": "4730d08e4ab3801e684df9f1aaaab790d5674e2f",
   "skills": {
     "orchestor-ad-creative-review": {
       "SKILL.ja.md": "8d6921ecfaa6974c6626ba9b81f5e5a27ea55c521cd128e0b9e92dec875f7032",
@@ -26,6 +26,31 @@
       "references/qa-rubric.md": "6214850346cb1d97a0ecc7cfa1a7dfaf27be7be95e994254cd1fb72d6eaf5377",
       "references/workflow.md": "80f7de715a0d7f043f6e64c08d5f5b78ff2e59b9e1e19dc6cf9376a3dec94c71"
     },
+    "orchestor-ad-localization": {
+      "SKILL.ja.md": "c47e569cf13ee5c37a7ad48091648d6f9b306e5d774e4e051d3db2820900b522",
+      "SKILL.md": "b7a203189f8ba6dfa168b139686e6caf1577f038dd82cff784fc94fccccc0597",
+      "evals/evals.json": "e278d3c220facead65b86ea7dcbcfbb0d314bc8574b80bb5f6bce4c3d6348371",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/qa-rubric.md": "50eb9e38ddd32d96c3c872238874afafdf0749f8e00a898d6cd4ba146d3f2292",
+      "references/workflow.md": "f03ba40cc29f50b42d58bbb01a0fe625d5e750fb349b5b97a961528a938f48d6"
+    },
+    "orchestor-ad-resize-pack": {
+      "SKILL.ja.md": "8a94d0f8214c0f71c07adfe328b3ef6d1512290c3bd4c3d441d9f47bb5d3cffc",
+      "SKILL.md": "499bb452589ca7a287f16a9b0a0221890012fed09877bd8ed629bacccfa5d9b0",
+      "evals/evals.json": "cbcdd4859ddce71bf239fce93682713a481feb1ad17a139035f7c1d5623bd183",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/placements.md": "049e3fb1165e4b05c746efa281fd56b2949e63f947cbafdcdda648a5f94dc54b",
+      "references/qa-rubric.md": "61ebe116f31d7c8e21608c037a5be581e56a09c4a48082cb26303feafdd7a42b",
+      "references/workflow.md": "a60a7c4350a2d79fe570f39181f498883d084e8cff545bad50ed86de8bffb230"
+    },
     "orchestor-ad-reverse-engineer": {
       "SKILL.ja.md": "093fa1f0727e4452ed1b6c85a3491f9513a8e409a2b63d96c741564f3da92f12",
       "SKILL.md": "1d3c403bf503df4c2843e03b24fc68351994c29e1032f41456722d1432b6301e",
@@ -37,6 +62,18 @@
       "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
       "references/qa-rubric.md": "e623b3b7bed6657b798b8b27f33076017dea0e8a46fd767899f7b43e7579e92d",
       "references/workflow.md": "f76be7cc414dcce8f8b6bd4b47b4c877010cec8984d16cbe8b5c3f938c75ef1f"
+    },
+    "orchestor-article-cover-image": {
+      "SKILL.ja.md": "db29bf16e9bbc18f2ec422a1e5037e70f6a31e9f155ee4bfc9551cfd74488036",
+      "SKILL.md": "6c6fb3f4ddaed299eac4dd94f9273c5c240926eab7b5f337e70ef46ec5015735",
+      "evals/evals.json": "da869e99ef708eff6e0fbbfb50cc81c76af693d27f8dcc6e46545857add8fce8",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/qa-rubric.md": "f92192094c6d9c3b2554edf31d3986929a73eb3057ecb2a89b75299c158b281b",
+      "references/workflow.md": "7054558256fabd0a35cd44feffbaf6ffc02e626cecf01e8f915690da5e87f656"
     },
     "orchestor-background-music": {
       "SKILL.ja.md": "176e0702528f12b0709001d5f87f701d63a7678436fec7a63408ad96efe01a54",
@@ -74,6 +111,18 @@
       "references/qa-rubric.md": "0b645a75e4f98a23b28ebfbbc84323909a68356c4e964ab70044e9d7c301a175",
       "references/workflow.md": "b10e25ab919e2b0a657068266553c3fd7125f00e5caec480ff0f8d1dc487e48c"
     },
+    "orchestor-campaign-mockup-set": {
+      "SKILL.ja.md": "8107950f96227dbaf3322874b8c278544a19d6a1e1b95d13d5f8bb3e2ed5f48d",
+      "SKILL.md": "153e9092ffcbf8656da8a06b068d9a5287f51d6e9b4eea23d348e4a7f9de0223",
+      "evals/evals.json": "257e8122b906a78219501fadb24b4bb20d589aec05205befdb16a1dd9c23abb8",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/qa-rubric.md": "65bf9000ac6d460960c5e21db29f13b93062a60bdd274d0f817fb0f091accb0f",
+      "references/workflow.md": "d0eeaec7ecc785d80600535954f32eca5122812c160b02536ac6d22a94c4ca71"
+    },
     "orchestor-captions": {
       "SKILL.ja.md": "928f42f0c257e6b6621ac7606691007abb04235e24015e8de869888c39dd9264",
       "SKILL.md": "e9bb75df15c9bb8c07dfcdcadd8749606c55aa36da4233c47706eca5e1337c08",
@@ -85,6 +134,18 @@
       "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
       "references/qa-rubric.md": "8cac8f7ca5b117a24b9b288259b9a3f9f2bee6620eb98c2bf41ae03ea5522c53",
       "references/workflow.md": "be7da6ac68b9d3c35d4aff734b1cff52e6cb7adfbf716ef2cdd3d46b3a1cc73a"
+    },
+    "orchestor-character-identity-kit": {
+      "SKILL.ja.md": "8820e64b92107734f06bd8ee4ceddf59c6a3e419c1c2f8c703a80a4a3f45e310",
+      "SKILL.md": "5db012bb167d27c4ea9ff346e673786313ce63b1352297f64592c1862196534f",
+      "evals/evals.json": "3304e1edcb0f23df190e229c3dc57324b26b62a139967ea247fbfe9fd3cffad4",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/qa-rubric.md": "4145fe101d9985a092174f1a6ba5649a8970c9c7f5339bcdf0bd668b835a6ad4",
+      "references/workflow.md": "b501078d90f3a4439f8c148b5d1870ccca61edf9c264ab3321121a49d3b81bb0"
     },
     "orchestor-ecommerce-image-set": {
       "SKILL.ja.md": "ee3fcef45e5f5d3bf28f96ca47ae531293b863554fe8d63bb308e0d3f0a8c218",
@@ -109,6 +170,19 @@
       "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
       "references/qa-rubric.md": "2001c9d0023e50df6a2821b481e5613efe4c069d04f6f33453c79c10f8f7506f",
       "references/workflow.md": "3e9138b13c18bf3c8d1898b9ef6e23f2474f774650f0805f6b08095733ebb525"
+    },
+    "orchestor-game-ua-ad": {
+      "SKILL.ja.md": "196736f5c8ced24fd7ea610c138b561387c40b95cd2ae360e3ced05355712ede",
+      "SKILL.md": "8e147ca570c1f3197cb43803202fe61d90aef591d2e88d16b14afd00e971fd3b",
+      "evals/evals.json": "098497425fc970ae0135d617c9715e5cabd871dc850b5bf7ac64e05aef5aede5",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/game-timeline.json": "fa4e5a80cd858da5dbc5edb7a9adf78155412b5b5065ccdee44058e42ad62d6a",
+      "references/qa-rubric.md": "5b115c6f25976dfbd90935e011b4b0cd1321f164b7dbf11f149e55cd73f960fe",
+      "references/workflow.md": "de47d84202498958e3937d9b48ed253eb4f85b96ebd306f6757ed142761547fe"
     },
     "orchestor-generate": {
       "SKILL.ja.md": "5a6cb294ebf511fb03c7dc9f07a5f2aa7919ba6bf593821d7a602f1a79f5cfad",
@@ -160,6 +234,54 @@
       "references/qa-rubric.md": "fc26374d25df1e1ab41d05a012cc46f5634f4f3cd7cbb007f846eab7152231f4",
       "references/workflow.md": "0baf605bb8c39ed77f6304033c9b8f61a7abecf9c81f08ec1f8f523a4514fa94"
     },
+    "orchestor-music-video": {
+      "SKILL.ja.md": "672d10333d93310a5e23ead9ba3b1f4ffc2e4ef3fc2fab482b22a4ae50c3f68d",
+      "SKILL.md": "b17d388eed9631551308dd92febd9acbd96ddc46917966aceaaafcd062b86286",
+      "evals/evals.json": "3ab2c8c8415b3e7dd89f4d9806a7e14627cc496869e512059db2c3c0cf9a6ba7",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/qa-rubric.md": "f7701e336b55a7d93c48d54b1900c0eb2209e5362c9417aa9e7b7081457b522c",
+      "references/workflow.md": "6299fc757f1ce383439afac38463e08a6de3a76c497dfbc3acaf5c4129d6257b"
+    },
+    "orchestor-picture-story": {
+      "SKILL.ja.md": "184ad8f300c2cd6f223eee2009d3026800bc69906862ae08a0de32cd5f1c8721",
+      "SKILL.md": "26c41514ae7d30d33cde05e124d47fa277c53f364ac47543acbaa2d084dc95a4",
+      "evals/evals.json": "10533deba161a37c9c41436b7491acc12b5a5521511f55394d08a011576f081d",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/qa-rubric.md": "3cfc0f9732e5915db66a56a8c86406acf758451d3fe6285f1ed8d197e9928edd",
+      "references/workflow.md": "acca31935020b99ce0c765ea2f2f435ab07e88cf00c65bbb2d2a9a2d7e267b08"
+    },
+    "orchestor-podcast-clip-recut": {
+      "SKILL.ja.md": "ed534abea64e48245e2aa6a9b0eaadbdd53220e0724c2017f80f6a00a7e34cf6",
+      "SKILL.md": "c9b6ccf2a0de45a0cd316ea602b752bf8dc46637f3ed821ccd631271ccd3701d",
+      "evals/evals.json": "8ffef6e27f94dbfb253c16e968cc1e29cc7a164af54405ed7d20ea610b9faf2c",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/qa-rubric.md": "caf12bbf3cbd6fdc272f80274fc06c68e2283eafac23eee8697b01b46cf18405",
+      "references/workflow.md": "fc8db6f5c4e1ab505fe6206679c241262e41ab19369486ee64e0bb8686575861"
+    },
+    "orchestor-product-launch-video": {
+      "SKILL.ja.md": "721894c15cd4a948b130176b3d569a3233b9685a282c2903c019f259eea6f21e",
+      "SKILL.md": "9351f0bc03e77a84ddcf25c2ae665671a4ceda52249b6f3c132377c0c79cdd9d",
+      "evals/evals.json": "257932a42fb2c75471c5880c549973d3504deb1b26c6288100645266743dbd0b",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/qa-rubric.md": "6ebb6b019f68609c910bd6b76522d2ed629fe0cedad2d6b5e686c645d46e498e",
+      "references/workflow.md": "2c7b11b88edd76669f8c63870f7c8379f46b4fe93ad109a8ecf0b94d700bb84b"
+    },
     "orchestor-product-photoshoot": {
       "SKILL.ja.md": "2eba40e91cd1c544752b08e6c070748493d3703bff864c41c906c1d2750a6c65",
       "SKILL.md": "e016865ad367adc00e9fe7654b790b1acbd577e79c2e83b2c2099b106f82637d",
@@ -197,16 +319,28 @@
       "references/workflow.md": "9208434c35c08f9b0ecff65ac84d85a1a57d7984f42fa6bbdecd87db041816b1"
     },
     "orchestor-setup": {
-      "SKILL.ja.md": "c75b10888ee927f45142c7af6e82769cc5514c9fa2d32dbd675d8ba8c9b46fff",
-      "SKILL.md": "f5554e18e2e9228c532d1d4d2256e8e8ce096723ec074fa014a107a1f214455d",
-      "evals/evals.json": "544a5f087288becdefad79ab8515d844e7545574c5a7624283c50e0361f11f95",
-      "references/agents.md": "daf61b7d4349137cbc7b3a3ded5c475a87cdd50b13b38ef6fe82da01b04f3ccf",
+      "SKILL.ja.md": "45d4d54039b31f8f363e8c40080c64bc6ddc3b7a508f30fee8b696a57f9c208d",
+      "SKILL.md": "e97956f60aab755c96c88792deafa847355ce19a9d0e5d91ab272b45a3485597",
+      "evals/evals.json": "bb58d741fe9ff398f44bf0a5cf6b3d7dd492b9d7dc5fc716706e6be581806190",
+      "references/agents.md": "e69060707644271a85f999432d821e35f06039df7f482926e4f882c6fa8eaa3c",
       "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
       "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
       "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
       "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
       "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
       "references/troubleshooting.md": "ecc777019ffcc7ba90082edd083195c2da39bdab41d30cc62f57347e68bb95a7"
+    },
+    "orchestor-social-carousel": {
+      "SKILL.ja.md": "6278924110083b3f6ea79713465cbe84e4771afe8a547772dabf800bef028e6f",
+      "SKILL.md": "30c685dfdb1854cbff63421c3e63c24b3f58c0136e5951bd58931b8bb6dce399",
+      "evals/evals.json": "aed8f666cf68ed11cdc671628ca12f00b5c8928899735bccec421a0cbfb9cafb",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/qa-rubric.md": "1fe646dbed603dc30debe3686f8708cad80e227dfb9e536219979624d65585a0",
+      "references/workflow.md": "7d7748cc7666476b10996a52a647752d6bf9cbe5e8e8ea2776e1c3060d790788"
     },
     "orchestor-social-vertical-video": {
       "SKILL.ja.md": "5a4da686abc9442cc3314ce2713b00f678b98692a56a8ebd58d43b9907a9bc8f",
@@ -349,6 +483,18 @@
       "references/qa-rubric.md": "b97f471a5f280650925f001b3ddfa33d357f3b28578d21be1a288959139b5c6f",
       "references/timeline-schema.ja.md": "eb21582935cedf60192c4dd2972afc77f7f90632134f5ec9594bc7e79d4d98cb",
       "references/timeline-schema.md": "9b4b50585a3a2c71db64d026a2899b6017daa36bb45922318099d868e5b6dd00"
+    },
+    "orchestor-virtual-try-on": {
+      "SKILL.ja.md": "6d2e7fd7f70cb273d686837a233c6f420412268f83a9eededd7198d0b8256b71",
+      "SKILL.md": "9fdc791ae6d02252f9f8c9402062b71dd0dad71bd591a5ba099d54f2b898a9eb",
+      "evals/evals.json": "0ab749d1f40ebabe236a4914d3e8cd1865165c58cb1e7320b6c63e3ed3e7c7cc",
+      "references/core-cost.md": "5df4dca3fd380a9f534b392ca78b6f4095e099e57549afebc4885e79e75d2752",
+      "references/core-errors.md": "54aca6de323cdf2226531f683362ab112e5a30568d9d5588638f2019da023ab0",
+      "references/core-jobs.md": "68f7d42a5116488a70a6f4d98367934edbf8a3eefbde9c11c97f5ba4387e2325",
+      "references/core-media-inputs.md": "60972154da109cd65ff5e591f95aec820fd8e28bc3e93719c488e6c5e5473a7d",
+      "references/core-setup.md": "801404cd022534febd8fff6788d94aadbeb0bdb9f7cbcb494d792995bf008ac2",
+      "references/qa-rubric.md": "49c9d1475f9c45c6b2ef98238a418078cfe8a74425de0a89ad2ebe0232a768ad",
+      "references/workflow.md": "b933d55a102ce39126be1736a41e133cd137e03833f4c19b703b485166fbea36"
     },
     "orchestor-voiceover": {
       "SKILL.ja.md": "1500459ef64af6d8befe816012059bf907d71c77583d99f40cc9709463adaa6d",

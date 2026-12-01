@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { resolve, dirname } from 'node:path';
+import { resolve, dirname, join, relative, sep } from 'node:path';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const json = path => JSON.parse(readFileSync(resolve(root, path), 'utf8'));
 const pkg = json('package.json');
@@ -18,6 +18,7 @@ for (const path of [...(manifest.commands ?? []), ...(manifest.agents ?? [])]) {
 }
 const market = json('.claude-plugin/marketplace.json');
 assert.equal(market.plugins[0].name, manifest.name);
+assert.equal(market.plugins[0].version, pkg.version);
 assert.equal(market.plugins[0].source, './');
 const source = json('skills-source.json');
 assert.match(source.commit, /^[a-f0-9]{40}$/);
@@ -26,12 +27,17 @@ assert.deepEqual(readdirSync(resolve(root, 'skills')).sort(), Object.keys(source
 for (const [name, files] of Object.entries(source.skills)) {
   assert.match(name, /^orchestor(?:-[a-z0-9]+)*$/);
   assert.ok(files['SKILL.md']);
+  const skillDir = resolve(root, 'skills', name);
+  const bundledFiles = readdirSync(skillDir, { recursive: true, withFileTypes: true })
+    .filter(entry => !entry.isDirectory())
+    .map(entry => relative(skillDir, join(entry.parentPath, entry.name)).split(sep).join('/'));
+  assert.deepEqual(bundledFiles.sort(), Object.keys(files).sort(), `File list mismatch: ${name}`);
   for (const [relativePath, digest] of Object.entries(files)) {
-    const path = resolve(root, 'skills', name, relativePath);
-    assert.ok(path.startsWith(resolve(root, 'skills', name) + '/'));
-    const body = readFileSync(path, 'utf8');
+    const path = resolve(skillDir, relativePath);
+    assert.ok(path.startsWith(skillDir + sep));
+    const body = readFileSync(path);
     assert.equal(createHash('sha256').update(body).digest('hex'), digest, `Skill drift: ${name}/${relativePath}`);
-    for (const [, link] of body.matchAll(/\]\(([^)]+)\)/g)) {
+    for (const [, link] of body.toString('utf8').matchAll(/\]\(([^)]+)\)/g)) {
       if (/^https?:/.test(link)) continue;
       const target = resolve(dirname(path), link.split('#')[0]);
       assert.ok(target.startsWith(root), `Escaping link: ${link}`);

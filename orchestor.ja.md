@@ -45,6 +45,18 @@ Orchestor は AI クリエイティブプラットフォームです。`orc` CLI
 | 既存の広告を採点し、直す点を優先度順に出す | [orchestor-ad-creative-review](skills/orchestor-ad-creative-review/SKILL.ja.md) |
 | 広告の構成を分解し、自社商品用のオリジナルの企画を書く | [orchestor-ad-reverse-engineer](skills/orchestor-ad-reverse-engineer/SKILL.ja.md) |
 | 流行の動画の動きを、自社のキャラクターで再現する | [orchestor-trend-remix](skills/orchestor-trend-remix/SKILL.ja.md) |
+| 承認済みの広告を配信面ごとのサイズに展開する | [orchestor-ad-resize-pack](skills/orchestor-ad-resize-pack/SKILL.ja.md) |
+| 広告の文言、ナレーション、字幕を市場ごとに調整する | [orchestor-ad-localization](skills/orchestor-ad-localization/SKILL.ja.md) |
+| 実際のプレイ映像を使ってゲームのインストール広告を作る | [orchestor-game-ua-ad](skills/orchestor-game-ua-ad/SKILL.ja.md) |
+| 商品写真から衣服や小物の着用画像を作る | [orchestor-virtual-try-on](skills/orchestor-virtual-try-on/SKILL.ja.md) |
+| SNS 投稿向けのスライドと原稿をそろえる | [orchestor-social-carousel](skills/orchestor-social-carousel/SKILL.ja.md) |
+| 記事のアイキャッチ、SNS プレビュー用画像、正方形画像を作る | [orchestor-article-cover-image](skills/orchestor-article-cover-image/SKILL.ja.md) |
+| 曲の拍や構成に合わせて映像を編集する | [orchestor-music-video](skills/orchestor-music-video/SKILL.ja.md) |
+| ページ間で同じキャラクターを保ちながら物語を絵本にする | [orchestor-picture-story](skills/orchestor-picture-story/SKILL.ja.md) |
+| ポッドキャストや対談の見どころを字幕付きの縦型クリップにする | [orchestor-podcast-clip-recut](skills/orchestor-podcast-clip-recut/SKILL.ja.md) |
+| 再利用できるキャラクター設定シート、参照画像、特徴のチェックリストを作る | [orchestor-character-identity-kit](skills/orchestor-character-identity-kit/SKILL.ja.md) |
+| 新製品の発表動画と短い縦型版を作る | [orchestor-product-launch-video](skills/orchestor-product-launch-video/SKILL.ja.md) |
+| 承認済みのキービジュアルを看板やスマートフォン画面などに展開したモックアップを作る | [orchestor-campaign-mockup-set](skills/orchestor-campaign-mockup-set/SKILL.ja.md) |
 
 ## インターフェース
 
@@ -54,4 +66,4 @@ CLI（`orc`）とホスト型 MCP サーバー（`https://mcp.orchestor.io/mcp`�
 
 生成はすべてジョブで、`COMPLETED`、`FAILED`、`CANCELED` のいずれかで終わります。生成にはワークスペースのクレジットを消費します。ユーザーが頼んだものだけを送信し、同じリクエストを再送するときは idempotency key を再利用してください。
 
-<!-- translation-source-sha256: db7952bb4642b48e968d19e5085ea951efd3d68feb45c230920e55684e1cec90 -->
+<!-- translation-source-sha256: 7edb06cf60342e55b625171abc782e84f7a5cb6de5d0436d66714fe3b2772f10 -->

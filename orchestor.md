@@ -46,6 +46,18 @@ asynchronous jobs in a workspace, through the `orc` CLI or the hosted MCP server
 | Score an existing ad and get ranked fixes | [orchestor-ad-creative-review](skills/orchestor-ad-creative-review/SKILL.md) |
 | Break down an ad's structure and write an original brief for your product | [orchestor-ad-reverse-engineer](skills/orchestor-ad-reverse-engineer/SKILL.md) |
 | Recreate a trending video's motion with your own character or mascot | [orchestor-trend-remix](skills/orchestor-trend-remix/SKILL.md) |
+| Resize an approved ad for multiple placements | [orchestor-ad-resize-pack](skills/orchestor-ad-resize-pack/SKILL.md) |
+| Adapt ad copy, narration and captions for each market | [orchestor-ad-localization](skills/orchestor-ad-localization/SKILL.md) |
+| Make a game install ad using actual gameplay | [orchestor-game-ua-ad](skills/orchestor-game-ua-ad/SKILL.md) |
+| Show a model wearing a photographed garment or accessory | [orchestor-virtual-try-on](skills/orchestor-virtual-try-on/SKILL.md) |
+| Create a set of slides and copy for a social post | [orchestor-social-carousel](skills/orchestor-social-carousel/SKILL.md) |
+| Make an article cover, a social preview and a square image | [orchestor-article-cover-image](skills/orchestor-article-cover-image/SKILL.md) |
+| Cut a music video to the beats and sections of a song | [orchestor-music-video](skills/orchestor-music-video/SKILL.md) |
+| Illustrate a story with consistent characters across pages | [orchestor-picture-story](skills/orchestor-picture-story/SKILL.md) |
+| Turn podcast or interview highlights into captioned vertical clips | [orchestor-podcast-clip-recut](skills/orchestor-podcast-clip-recut/SKILL.md) |
+| Create reusable character sheets, reference images and an identity checklist | [orchestor-character-identity-kit](skills/orchestor-character-identity-kit/SKILL.md) |
+| Make a launch film and shorter vertical cuts | [orchestor-product-launch-video](skills/orchestor-product-launch-video/SKILL.md) |
+| Show an approved campaign visual across placements such as billboards and phone screens | [orchestor-campaign-mockup-set](skills/orchestor-campaign-mockup-set/SKILL.md) |
 
 ## Interfaces
 

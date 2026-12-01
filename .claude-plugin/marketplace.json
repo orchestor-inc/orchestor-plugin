@@ -6,8 +6,8 @@
   "plugins": [
     {
       "name": "orchestor",
-      "version": "0.6.0",
-      "description": "30 Orchestor skills and hosted MCP for image, video and audio generation, video editing, product photography, ads, UGC videos, thumbnails, dubbing and explainers.",
+      "version": "0.7.0",
+      "description": "42 Orchestor skills and hosted MCP for image, video and audio generation, video editing, product photography, ads, UGC videos, thumbnails, dubbing and explainers.",
       "author": {
         "name": "Orchestor",
         "url": "https://orchestor.io"
@@ -33,6 +33,6 @@
     }
   ],
   "metadata": {
-    "description": "30 Orchestor skills and hosted MCP for image, video and audio generation, video editing, product photography, ads, UGC videos, thumbnails, dubbing and explainers."
+    "description": "42 Orchestor skills and hosted MCP for image, video and audio generation, video editing, product photography, ads, UGC videos, thumbnails, dubbing and explainers."
   }
 }

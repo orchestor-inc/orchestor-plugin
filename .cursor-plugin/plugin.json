@@ -1,7 +1,7 @@
 {
   "name": "orchestor",
-  "version": "0.5.0",
-  "description": "Image, video and audio generation, video editing and product photography via Orchestor, the AI creative platform, with the hosted MCP server.",
+  "version": "0.6.0",
+  "description": "30 Orchestor skills and hosted MCP for image, video and audio generation, video editing, product photography, ads, UGC videos, thumbnails, dubbing and explainers.",
   "author": {
     "name": "Orchestor",
     "url": "https://orchestor.io"
@@ -15,6 +15,11 @@
     "video-editing",
     "text-to-speech",
     "product-photography",
+    "ads",
+    "ugc-video",
+    "thumbnails",
+    "dubbing",
+    "explainers",
     "generative-ai",
     "mcp"
   ],

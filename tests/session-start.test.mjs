@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,8 +16,9 @@ test('session hook returns packaged context even from an unrelated project', t =
   });
   const parsed = JSON.parse(output);
   assert.equal(parsed.hookSpecificOutput.hookEventName, 'SessionStart');
-  assert.match(parsed.hookSpecificOutput.additionalContext, /orchestor-generate/);
-  assert.match(parsed.hookSpecificOutput.additionalContext, /Installation\nis not authentication/);
+  const root = fileURLToPath(new URL('../', import.meta.url));
+  const context = readFileSync(new URL('../orchestor-session.md', import.meta.url), 'utf8');
+  assert.equal(parsed.hookSpecificOutput.additionalContext, `Orchestor plugin root: ${root}\n${context}`);
   assert.ok(!output.includes('SECRET_SENTINEL'));
   assert.ok(!output.includes('PRIVATE_SENTINEL'));
   assert.ok(!output.includes(cwd));

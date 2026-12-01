@@ -57,7 +57,8 @@ claude plugin install orchestor@orchestor
 | コンポーネント | 内容 |
 | --- | --- |
 | **MCP** | `.mcp.json` が OAuth で `https://mcp.orchestor.io/mcp` に接続します。プラグインに資格情報は含まれません。 |
-| **スキル** | [`orchestor-generate`](skills/orchestor-generate/SKILL.ja.md)（画像と動画）、[`orchestor-video-edit`](skills/orchestor-video-edit/SKILL.ja.md)（アップスケール、背景削除、字幕、リフレーム、リップシンク）、[`orchestor-audio`](skills/orchestor-audio/SKILL.ja.md)（音声合成、ボイスチェンジ、文字起こし）、[`orchestor-product-photoshoot`](skills/orchestor-product-photoshoot/SKILL.ja.md)（商品画像）。 |
+| **[コアスキル](orchestor.ja.md#コアスキル)** | セットアップ、画像・動画生成、商品撮影、動画編集、読み上げ、動きの転写、タイムライン編集の 7 種類。 |
+| **[ジョブスキル](orchestor.ja.md#ジョブスキル)** | 広告、UGC 動画、サムネイル、吹き替え動画、ナレーション付き解説動画などを仕上げる 23 種類。 |
 | **セッションフック** | セッション開始時に、プラグインのスキルへの短い案内を追加します。読むのは同梱ファイルだけで、プロジェクトの走査、ネットワーク通信、資格情報へのアクセスは行いません。 |
 
 スキルは `orc` CLI でも動きます。`curl -fsSL https://orchestor.io/install | sh` でインストールしてください。CLI と MCP のログインは別々です。
@@ -99,4 +100,4 @@ claude plugin validate .claude-plugin/marketplace.json
 
 [MIT](LICENSE)。
 
-<!-- translation-source-sha256: 57bbf03ded22df0b81894e59ba4d03580f61d55f8cedfe647b33f22ce9d7ab2a -->
+<!-- translation-source-sha256: 488730152a70b32a8163f2cd79dce5f174e7e53aa59b7ee3e45e5e318f42fbfa -->

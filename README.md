@@ -61,7 +61,8 @@ returns the output. Each generation spends credits from the authorized workspace
 | Component | Description |
 | --- | --- |
 | **MCP** | `.mcp.json` connects to `https://mcp.orchestor.io/mcp` over OAuth. The plugin contains no credentials. |
-| **Skills** | [`orchestor-generate`](skills/orchestor-generate/SKILL.md) (images and video), [`orchestor-video-edit`](skills/orchestor-video-edit/SKILL.md) (upscale, background removal, captions, reframe, lip sync), [`orchestor-audio`](skills/orchestor-audio/SKILL.md) (speech, voice change, transcription) and [`orchestor-product-photoshoot`](skills/orchestor-product-photoshoot/SKILL.md) (product images). |
+| **[Core skills](orchestor.md#core-skills)** | 7 skills for setup, image and video generation, product photography, video editing, text to speech, motion transfer and timeline assembly. |
+| **[Job skills](orchestor.md#job-skills)** | 23 skills for deliverables such as ads, UGC videos, thumbnails, dubbed videos and narrated explainers. |
 | **Session hook** | Adds a short pointer to the plugin's skills at session start. It reads only packaged files: no project scan, network call or credential access. |
 
 The skills also work with the `orc` CLI. Install it with

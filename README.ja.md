@@ -87,7 +87,7 @@ claude plugin validate .claude-plugin/plugin.json
 claude plugin validate .claude-plugin/marketplace.json
 ```
 
-ビルドは不要です。[BENCHMARK.md](BENCHMARK.md) に、参照した Vercel プラグインの固定バージョンを記録しています。
+ビルドは不要です。
 
 ## ドキュメント
 

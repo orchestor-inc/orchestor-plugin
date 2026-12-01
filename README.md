@@ -97,7 +97,7 @@ claude plugin validate .claude-plugin/plugin.json
 claude plugin validate .claude-plugin/marketplace.json
 ```
 
-No build step. [BENCHMARK.md](BENCHMARK.md) records the pinned Vercel plugin reference.
+No build step.
 
 ## Documentation
 

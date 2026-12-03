@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "orchestor": {
+      "url": "https://mcp.orchestor.io/mcp"
+    }
+  }
+}

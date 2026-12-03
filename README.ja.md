@@ -37,6 +37,9 @@ claude plugin install orchestor@orchestor
 | GitHub Copilot CLI | 汎用プラグインマニフェストを同梱。動作は未検証 |
 | Grok Build | 汎用プラグインマニフェストを同梱。動作は未検証 |
 | Kimi Code | マニフェストを同梱。動作は未検証 |
+| Gemini CLI | `gemini extensions install https://github.com/orchestor-inc/orchestor-plugin`。`gemini extensions validate` は成功 |
+| Antigravity | `agy plugin install https://github.com/orchestor-inc/orchestor-plugin`。`agy plugin validate` は成功 |
+| Perplexity | このリポジトリをカスタムプラグインとして追加（ルートの `mcp.json` と `.claude-plugin/plugin.json`） |
 
 インストールとセッションフックには Node.js 24 以上が必要です。
 

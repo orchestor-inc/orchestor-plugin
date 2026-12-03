@@ -1,0 +1,14 @@
+{
+  "name": "orchestor",
+  "version": "0.8.0",
+  "description": "Generate and edit images, video and audio with Orchestor: 42 skills plus the hosted Orchestor MCP server.",
+  "contextFileName": "orchestor.md",
+  "mcpServers": {
+    "orchestor": {
+      "httpUrl": "https://mcp.orchestor.io/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

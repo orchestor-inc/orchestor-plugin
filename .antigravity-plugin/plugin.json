@@ -1,0 +1,7 @@
+{
+  "name": "orchestor",
+  "displayName": "Orchestor",
+  "description": "42 Orchestor skills and hosted MCP for image, video and audio generation, video editing, product photography, ads, UGC videos, thumbnails, dubbing and explainers.",
+  "version": "0.8.0",
+  "logo": "assets/orchestor.png"
+}

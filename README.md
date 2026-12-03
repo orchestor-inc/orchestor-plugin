@@ -40,6 +40,9 @@ Installation does not grant access on its own.
 | GitHub Copilot CLI | Generic plugin manifest included; runtime not tested |
 | Grok Build | Generic plugin manifest included; runtime not tested |
 | Kimi Code | Manifest included; runtime not tested |
+| Gemini CLI | `gemini extensions install https://github.com/orchestor-inc/orchestor-plugin`; `gemini extensions validate` passes |
+| Antigravity | `agy plugin install https://github.com/orchestor-inc/orchestor-plugin`; `agy plugin validate` passes |
+| Perplexity | Upload this repository as a custom plugin (root `mcp.json` and `.claude-plugin/plugin.json`) |
 
 Requires Node.js 24+ for installation and the session hook.
 
@@ -60,7 +63,7 @@ returns the output. Each generation spends credits from the authorized workspace
 
 | Component | Description |
 | --- | --- |
-| **MCP** | `.mcp.json` connects to `https://mcp.orchestor.io/mcp` over OAuth. The plugin contains no credentials. |
+| **MCP** | `.mcp.json` (and `mcp.json`, `mcp_config.json`, `gemini-extension.json` for other agents) connects to `https://mcp.orchestor.io/mcp` over OAuth. The plugin contains no credentials. |
 | **[Core skills](orchestor.md#core-skills)** | 7 skills for setup, image and video generation, product photography, video editing, text to speech, motion transfer and timeline assembly. |
 | **[Job skills](orchestor.md#job-skills)** | 35 skills for deliverables such as ads, UGC videos, thumbnails, dubbed videos and narrated explainers. |
 | **Session hook** | Adds a short pointer to the plugin's skills at session start. It reads only packaged files: no project scan, network call or credential access. |

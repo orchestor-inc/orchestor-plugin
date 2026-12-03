@@ -12,6 +12,16 @@ for (const dir of ['.claude-plugin', '.cursor-plugin', '.plugin', '.kimi-plugin'
   assert.equal(manifest.version, pkg.version);
   assert.equal(manifest.repository, 'https://github.com/orchestor-inc/orchestor-plugin');
 }
+const antigravity = json('.antigravity-plugin/plugin.json');
+assert.equal(antigravity.name, 'orchestor');
+assert.equal(antigravity.version, pkg.version);
+assert.ok(existsSync(resolve(root, antigravity.logo)));
+const gemini = json('gemini-extension.json');
+assert.equal(gemini.name, 'orchestor');
+assert.equal(gemini.version, pkg.version);
+assert.ok(existsSync(resolve(root, gemini.contextFileName)));
+assert.equal(gemini.mcpServers.orchestor.httpUrl, 'https://mcp.orchestor.io/mcp');
+assert.deepEqual(json('mcp_config.json'), {mcpServers:{orchestor:{url:'https://mcp.orchestor.io/mcp'}}});
 const manifest = json('.claude-plugin/plugin.json');
 for (const path of [...(manifest.commands ?? []), ...(manifest.agents ?? [])]) {
   assert.ok(existsSync(resolve(root, path)), `Missing component: ${path}`);
@@ -50,4 +60,4 @@ for (const path of ['.mcp.json', 'mcp.json']) {
   assert.deepEqual(json(path), {mcpServers:{orchestor:{type:'http',url:'https://mcp.orchestor.io/mcp'}}});
 }
 assert.equal(json('.kimi-plugin/plugin.json').mcpServers.orchestor.url, 'https://mcp.orchestor.io/mcp');
-console.log(`Validated ${Object.keys(source.skills).length} pinned skills, 4 plugin manifests, the marketplace entry, commands, agents, and MCP settings`);
+console.log(`Validated ${Object.keys(source.skills).length} pinned skills, 6 plugin manifests, the marketplace entry, commands, agents, and MCP settings`);

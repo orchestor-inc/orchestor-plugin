@@ -46,6 +46,28 @@ Installation does not grant access on its own.
 
 Requires Node.js 24+ for installation and the session hook.
 
+### Cline
+
+1. In Cline, open **MCP Servers** → **Configure** → **Configure MCP Servers** to
+   open `cline_mcp_settings.json`.
+2. Add the `orchestor` entry under `mcpServers` and save the file.
+
+   ```json
+   {
+     "mcpServers": {
+       "orchestor": {
+         "type": "streamableHttp",
+         "url": "https://mcp.orchestor.io/mcp",
+         "disabled": false,
+         "autoApprove": []
+       }
+     }
+   }
+   ```
+
+3. In **MCP Servers**, select **Authenticate** for `orchestor`. Sign in to
+   Orchestor in your browser and authorize a workspace.
+
 ## Usage
 
 Describe what you want:
